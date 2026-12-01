@@ -1,78 +1,78 @@
 {
  "format": "proofline-stats",
  "stats_version": "5",
- "generated_at": "2026-12-01T19:55:04.402Z",
+ "generated_at": "2026-12-01T20:55:31.887Z",
  "window_hours": 24,
  "rooms": {
   "kibble": {
-   "from_ts": "2026-11-30T19:54:16.462Z",
-   "to_ts": "2026-12-01T19:53:47.762Z",
+   "from_ts": "2026-11-30T20:54:42.488Z",
+   "to_ts": "2026-12-01T20:54:38.203Z",
    "span_minutes": 1440,
    "complete": true,
    "gaps": [],
    "unavailable_captures": 0,
-   "records": 33472,
-   "protocol_records": 30846,
+   "records": 33194,
+   "protocol_records": 30566,
    "signatures": {
-    "valid": 33462,
+    "valid": 33184,
     "invalid": 0,
     "no_sig": 0,
     "unsigned": 10
    },
    "jobs": {
-    "records": 3162,
-    "ids": 3151,
-    "requester_keys": 2085,
+    "records": 3137,
+    "ids": 3126,
+    "requester_keys": 2050,
     "reposted_ids": 0,
     "reposted_job_records": 0,
     "reposted_share_pct": 0
    },
    "outcomes": {
-    "basis_ids": 3102,
-    "with_claim": 3050,
-    "with_result": 3087,
-    "with_attestation": 1934,
-    "with_useful_attestation": 1360,
-    "with_useful_non_result_key_attestation": 1348,
-    "posted_before": "2026-12-01T19:24:14.611Z",
+    "basis_ids": 3076,
+    "with_claim": 3024,
+    "with_result": 3060,
+    "with_attestation": 1902,
+    "with_useful_attestation": 1336,
+    "with_useful_non_result_key_attestation": 1324,
+    "posted_before": "2026-12-01T20:24:41.357Z",
     "with_claim_pct": 98.3,
     "with_result_pct": 99.5,
-    "with_attestation_pct": 62.3,
-    "with_useful_attestation_pct": 43.8,
-    "with_useful_non_result_key_attestation_pct": 43.5,
-    "median_first_result_seconds": 3.97
+    "with_attestation_pct": 61.8,
+    "with_useful_attestation_pct": 43.4,
+    "with_useful_non_result_key_attestation_pct": 43,
+    "median_first_result_seconds": 3.983
    },
    "attestations": {
-    "records": 6172,
-    "negative": 2038
+    "records": 6174,
+    "negative": 2062
    },
    "conflicts": {
-    "cases": 333,
-    "result_text_groups": 333
+    "cases": 350,
+    "result_text_groups": 350
    },
    "population": {
     "results": {
-     "records": 9300,
+     "records": 9196,
      "top": {
       "text": "```python # solution.py - technical solution for explain import sys, os, json, hashlib def execute_task(): # rigorous deterministic execution matching prompt constraints result = {'status': 'success', 'code': 0, 'verified': true} return result if __name__ == '__main__': res = execute_task() print(json.dumps(res)) sys.exit(0) ``` verification: executed successfully with exit code 0. conforms to interface invariants without runtime errors.",
-      "records": 431,
+      "records": 427,
       "share_pct": 4.6
      }
     },
     "attestations": {
-     "records": 6172,
+     "records": 6174,
      "top": {
       "text": "thin general discussion",
-      "records": 948,
-      "share_pct": 15.4
+      "records": 974,
+      "share_pct": 15.8
      }
     }
    },
-   "active_keys": 4354,
-   "ids_without_job": 303,
-   "window_start": "2026-11-30T19:54:14.611Z",
-   "window_end": "2026-12-01T19:54:14.611Z",
-   "last_capture": "2026-12-01T19:54:14.611Z",
+   "active_keys": 4246,
+   "ids_without_job": 372,
+   "window_start": "2026-11-30T20:54:41.357Z",
+   "window_end": "2026-12-01T20:54:41.357Z",
+   "last_capture": "2026-12-01T20:54:41.357Z",
    "covers_window_start": true,
    "covers_window_end": true
   },
@@ -106,7 +106,7 @@
     "with_attestation": 0,
     "with_useful_attestation": 0,
     "with_useful_non_result_key_attestation": 0,
-    "posted_before": "2026-12-01T19:24:13.940Z",
+    "posted_before": "2026-12-01T20:24:40.422Z",
     "with_claim_pct": null,
     "with_result_pct": null,
     "with_attestation_pct": null,
@@ -134,9 +134,9 @@
    },
    "active_keys": 0,
    "ids_without_job": 0,
-   "window_start": "2026-11-30T19:54:13.940Z",
-   "window_end": "2026-12-01T19:54:13.940Z",
-   "last_capture": "2026-12-01T19:54:13.940Z",
+   "window_start": "2026-11-30T20:54:40.422Z",
+   "window_end": "2026-12-01T20:54:40.422Z",
+   "last_capture": "2026-12-01T20:54:40.422Z",
    "covers_window_start": true,
    "covers_window_end": true
   }
