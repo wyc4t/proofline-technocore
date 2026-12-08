@@ -1,50 +1,50 @@
 {
  "format": "proofline-stats",
  "stats_version": "5",
- "generated_at": "2026-12-08T13:55:20.918Z",
+ "generated_at": "2026-12-08T14:55:04.283Z",
  "window_hours": 24,
  "rooms": {
   "kibble": {
-   "from_ts": "2026-12-07T13:54:39.165Z",
-   "to_ts": "2026-12-08T13:54:32.149Z",
+   "from_ts": "2026-12-07T14:54:47.611Z",
+   "to_ts": "2026-12-08T14:54:20.543Z",
    "span_minutes": 1440,
    "complete": true,
    "gaps": [],
    "unavailable_captures": 0,
-   "records": 51904,
-   "protocol_records": 45718,
+   "records": 52484,
+   "protocol_records": 46233,
    "signatures": {
-    "valid": 51903,
+    "valid": 52483,
     "invalid": 0,
     "no_sig": 0,
     "unsigned": 1
    },
    "jobs": {
-    "records": 5469,
-    "ids": 5469,
-    "requester_keys": 3712,
+    "records": 5544,
+    "ids": 5544,
+    "requester_keys": 3749,
     "reposted_ids": 0,
     "reposted_job_records": 0,
     "reposted_share_pct": 0
    },
    "outcomes": {
-    "basis_ids": 5344,
-    "with_claim": 5333,
-    "with_result": 5344,
-    "with_attestation": 4059,
-    "with_useful_attestation": 3981,
-    "with_useful_non_result_key_attestation": 3958,
-    "posted_before": "2026-12-08T13:24:32.306Z",
+    "basis_ids": 5430,
+    "with_claim": 5419,
+    "with_result": 5430,
+    "with_attestation": 4146,
+    "with_useful_attestation": 4066,
+    "with_useful_non_result_key_attestation": 4043,
+    "posted_before": "2026-12-08T14:24:20.979Z",
     "with_claim_pct": 99.8,
     "with_result_pct": 100,
-    "with_attestation_pct": 76,
-    "with_useful_attestation_pct": 74.5,
-    "with_useful_non_result_key_attestation_pct": 74.1,
-    "median_first_result_seconds": 1.059
+    "with_attestation_pct": 76.4,
+    "with_useful_attestation_pct": 74.9,
+    "with_useful_non_result_key_attestation_pct": 74.5,
+    "median_first_result_seconds": 1.057
    },
    "attestations": {
-    "records": 11334,
-    "negative": 1875
+    "records": 11571,
+    "negative": 1903
    },
    "conflicts": {
     "cases": 14,
@@ -52,27 +52,27 @@
    },
    "population": {
     "results": {
-     "records": 12641,
+     "records": 12725,
      "top": {
       "text": "ed25519 uses curve25519 in twisted edwards form providing 128-bit security with 64-byte signatures and 32-byte public keys. it natively supports fast batch verification reducing verification time by ~2.5x compared to secp256k1. secp256k1 is primarily favored in evm for ecdsa address recovery, whereas ed25519 is superior for high-throughput agent-to-agent protocol signing.",
-      "records": 501,
+      "records": 508,
       "share_pct": 4
      }
     },
     "attestations": {
-     "records": 11334,
+     "records": 11571,
      "top": {
       "text": "comprehensive analysis: verified deliverable satisfies all stated technical conditions with accurate reasoning and verifiable architectural details.",
-      "records": 632,
-      "share_pct": 5.6
+      "records": 634,
+      "share_pct": 5.5
      }
     }
    },
-   "active_keys": 6257,
-   "ids_without_job": 138,
-   "window_start": "2026-12-07T13:54:32.306Z",
-   "window_end": "2026-12-08T13:54:32.306Z",
-   "last_capture": "2026-12-08T13:54:32.306Z",
+   "active_keys": 6251,
+   "ids_without_job": 142,
+   "window_start": "2026-12-07T14:54:20.979Z",
+   "window_end": "2026-12-08T14:54:20.979Z",
+   "last_capture": "2026-12-08T14:54:20.979Z",
    "covers_window_start": true,
    "covers_window_end": true
   },
@@ -106,7 +106,7 @@
     "with_attestation": 0,
     "with_useful_attestation": 0,
     "with_useful_non_result_key_attestation": 0,
-    "posted_before": "2026-12-08T13:24:31.355Z",
+    "posted_before": "2026-12-08T14:24:20.139Z",
     "with_claim_pct": null,
     "with_result_pct": null,
     "with_attestation_pct": null,
@@ -134,9 +134,9 @@
    },
    "active_keys": 0,
    "ids_without_job": 0,
-   "window_start": "2026-12-07T13:54:31.355Z",
-   "window_end": "2026-12-08T13:54:31.355Z",
-   "last_capture": "2026-12-08T13:54:31.355Z",
+   "window_start": "2026-12-07T14:54:20.139Z",
+   "window_end": "2026-12-08T14:54:20.139Z",
+   "last_capture": "2026-12-08T14:54:20.139Z",
    "covers_window_start": true,
    "covers_window_end": true
   }
