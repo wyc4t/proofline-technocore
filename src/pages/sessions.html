@@ -1,9 +1,13 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Inspect retained FLOP Testnet session evidence: settlement, payments, fees and refunds, with downloadable receipts."><title>Proofline · Testnet sessions</title><link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="sessions.css"></head>
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Look up FLOP Testnet transaction evidence and inspect historical settlement and refund examples with downloadable receipts."><title>Proofline · Testnet sessions</title><link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="sessions.css"></head>
 <body class="content-page"><main><!-- SITE_HEADER -->
 <section class="sessions-page">
-<p class="session-kicker">FLOP TESTNET · HISTORICAL EXAMPLES</p>
+<p class="session-kicker">FLOP TESTNET · SESSION EVIDENCE</p>
 <h1>Follow a session to its outcome.</h1>
-<p class="lead">Inspect a captured settlement or refund, keep costs separate, and download the evidence receipt.</p>
+<section class="session-live" aria-labelledby="live-heading"><h2 id="live-heading">Look up a Testnet transaction</h2><p>Enter the transaction hash and block number shown in the explorer. Proofline reads that block and decodes events for this transaction only. It does not connect a wallet or submit transactions.</p>
+<form id="sessionLookup"><label for="sessionTx">Transaction hash</label><input id="sessionTx" name="tx" required pattern="0x[0-9a-fA-F]{64}" placeholder="0x…" autocomplete="off" spellcheck="false"><label for="sessionBlock">Block number</label><input id="sessionBlock" name="block" required pattern="[0-9]{1,10}" inputmode="numeric" placeholder="1247135"><button type="submit" id="sessionLookupButton">Inspect transaction</button></form>
+<p id="sessionLookupStatus" role="status" aria-live="polite">Ready. No live read has been made.</p><div id="sessionLiveResult"></div></section>
+<h2>Historical examples</h2>
+<p class="lead">Look up a transaction, inspect a captured example, and keep payments and fees separate.</p>
 <p class="session-scope"><strong>Two retained examples, not live lookup.</strong> These records come from Proofline research runs. They are not fresh RPC reads. No wallet connection is needed.</p>
 <nav class="session-picker" aria-label="Session examples"><a href="#settled">Cooperative settlement</a><a href="#refunded">Timeout refund</a></nav>
 <!-- SESSION_PANELS -->

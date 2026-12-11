@@ -1,0 +1,6 @@
+{
+  "source": "@polkadot/types-support@17.0.2 static-substrate.js; synthetic system.remark and ExtrinsicSuccess control, not FLOP evidence",
+  "extrinsic": "0x1004000000",
+  "txHash": "0x060086b064863b2838cb6f0158f7ffbe58966d43b77c551104a5c57cf9e08f14",
+  "events": "0x04000000000000000000000000"
+}
