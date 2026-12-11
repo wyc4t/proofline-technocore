@@ -116,3 +116,31 @@ Apache-2.0
 `/` is Overview; `/cases`, `/examples`, `/daily` and `/about` are the other public pages. Legacy `/?case=…`, `/app?case=…`, `/digest` and `/#about` links remain supported.
 
 Edit HTML templates in `src/pages/`. `scripts/layout.mjs` supplies the single shared header/footer; `npm run build` generates the page HTML and browser scripts in `dist/`. Do not hand-edit generated page headers. Live controls belong to Cases. The home page fetches archive figures once and reads only room status once per minute.
+
+## FLOP Testnet context (December 11, 2026)
+
+Overview and About distinguish off-chain claims from Testnet payments and rewards.
+Proofline does not yet associate a case with a wallet or compute session. Voucher
+balances alone cannot establish case-level settlement. No settlement stage or
+reward estimate is inferred from the room records.
+
+`src/lib/network.js` pins the opening Testnet genesis from the official network
+profile. This is configuration, not a live chain observation. The read-only
+inspection command fetches genesis first, stops on a mismatch, then preserves a
+reported finalized header, runtime version and raw metadata at the same block:
+
+```sh
+node scripts/inspect-testnet.mjs > testnet-inspection.json
+```
+
+The command makes five sequential RPC reads, with no retries, and needs no wallet
+or secret. It records exact JSON-RPC request/response objects and a SHA-256 of the
+metadata bytes. It trusts the configured RPC and does not independently verify
+finality, storage proofs, settlement or voucher eligibility. A mismatch requires
+review and a separate network history; never overwrite the genesis pin to silence
+it. Run this from a network-enabled environment before designing runtime event
+adapters. No scheduled chain collector has been enabled.
+
+Archive feeds have bounded requests and explicit errors. Overview shows statistics
+generation time, labels snapshots over three hours old as stale, and offers manual
+refresh. A failed daily feed is distinct from an empty digest.

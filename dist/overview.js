@@ -45,14 +45,43 @@ function compactRoomText(c,since,now=Date.now()){if(c.status==='error')return `$
 // Sidebar-sized status; the full archived date and coverage stay in the status dialog.
 function caseListStatus(captures,now=Date.now()){return [...captures].sort((a,b)=>(a.room==='kibble'?-1:1)-(b.room==='kibble'?-1:1)).map(c=>{if(c.status==='error')return c.room+' delayed';if(!c.lastOkAt)return c.room+' loading';if(c.roomEmpty)return c.room+' empty';const age=Math.floor((now-Date.parse(c.windowEnd))/1000);if(!Number.isFinite(age))return c.room+' no data';if(age<0)return c.room+' clock+';return c.room+' '+(age<90?age+' s':age<7200?Math.floor(age/60)+' min':Math.floor(age/3600)+' h')}).join(' · ')}
 
+// Bound requests and response-body reads, including browsers without AbortSignal.timeout.
+async function fetchFeed(url, {fetchImpl = fetch, timeoutMs = 10000, read = response => response.json()} = {}) {
+  const controller = new AbortController();
+  let timer;
+  try {
+    return await Promise.race([
+      (async () => {
+        const response = await fetchImpl(url, {cache: 'no-store', signal: controller.signal});
+        if (!response.ok) throw Error(`Feed returned HTTP ${response.status}`);
+        return await read(response);
+      })(),
+      new Promise((_, reject) => { timer = setTimeout(() => { controller.abort(); reject(Error('Feed timed out')); }, timeoutMs); }),
+    ]);
+  } finally { clearTimeout(timer); }
+}
+function feedFreshness(value, now = Date.now(), maxAgeMs = 3 * 3600000) {
+  const generated = Date.parse(value);
+  if (!Number.isFinite(generated)) return 'freshness unknown';
+  if (generated > now + 5 * 60000) return 'timestamp ahead of clock';
+  return now - generated > maxAgeMs ? 'stale snapshot' : 'recent snapshot';
+}
+
+
 
 
 const RAW='https://raw.githubusercontent.com/wyc4t/proofline-technocore/archive-data/',byId=id=>document.getElementById(id),n=x=>x==null?'—':Number(x).toLocaleString('en-US'),p=x=>x==null?'—':Math.round(x)+'%';
 let captures=[];
-const json=async url=>{const r=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(10000)});if(!r.ok)throw Error('Unavailable');return r.json()};
-json(RAW+'stats/latest.json').then(s=>{const k=s.rooms.kibble;byId('sJobs').textContent=n(k.jobs.records);byId('sResult').textContent=p(k.outcomes.with_result_pct);byId('sUseful').textContent=p(k.outcomes.with_useful_attestation_pct);byId('sUsefulOther').textContent=p(k.outcomes.with_useful_non_result_key_attestation_pct);byId('sReposted').textContent=p(k.jobs.reposted_share_pct);byId('sScope').textContent=formatUTCWindow(k.window_start,k.window_end);byId('sDetail').textContent=`${k.complete?'No known gaps':'Has gaps · partial'} · ${k.covers_window_start&&k.covers_window_end?'window covered':'partial or unknown window coverage'} · observed ${formatUTCWindow(k.from_ts,k.to_ts)} · ${n(k.signatures?.valid)} signatures re-checked`}).catch(()=>byId('sDetail').textContent='Archive figures unavailable. Try again later.');
-json(RAW+'stats/daily/index.json').then(index=>{const d=[...(index.days||[])].sort((a,b)=>b.day.localeCompare(a.day))[0],k=d?.rooms?.kibble;byId('latestDay').textContent=d?`${d.day} UTC · ${k?.full_day?'full day':'partial day'} · ${n(k?.jobs)} jobs posted.`:'No daily digest is available yet.'}).catch(()=>byId('latestDay').textContent='Daily digest unavailable right now.');
+const json=fetchFeed;
+async function refreshOverview(){
+const figures=json(RAW+'stats/latest.json').then(s=>{const k=s.rooms.kibble;if(!k?.jobs||!k?.outcomes)throw Error('Invalid statistics');byId('sJobs').textContent=n(k.jobs.records);byId('sResult').textContent=p(k.outcomes.with_result_pct);byId('sUseful').textContent=p(k.outcomes.with_useful_attestation_pct);byId('sUsefulOther').textContent=p(k.outcomes.with_useful_non_result_key_attestation_pct);byId('sReposted').textContent=p(k.jobs.reposted_share_pct);byId('sScope').textContent=formatUTCWindow(k.window_start,k.window_end);byId('sDetail').textContent=`${feedFreshness(s.generated_at)} · generated ${s.generated_at||'at an unknown time'} · ${k.complete?'No known gaps':'Has gaps · partial'} · ${k.covers_window_start&&k.covers_window_end?'window covered':'partial or unknown window coverage'} · observed ${formatUTCWindow(k.from_ts,k.to_ts)} · ${n(k.signatures?.valid)} signatures re-checked`}).catch(()=>{for(const id of ['sJobs','sResult','sUseful','sUsefulOther','sReposted'])byId(id).textContent='—';byId('sDetail').textContent='Archive figures unavailable. Use Refresh archive figures to retry.'});
+const digest=json(RAW+'stats/daily/index.json').then(index=>{if(!Array.isArray(index.days))throw Error('Invalid digest');const d=[...index.days].sort((a,b)=>b.day.localeCompare(a.day))[0],k=d?.rooms?.kibble;byId('latestDay').textContent=d?`${d.day} UTC · ${k?.full_day?'full day':'partial day'} · ${n(k?.jobs)} jobs posted.`:'No daily digest is available yet.'}).catch(()=>byId('latestDay').textContent='Daily digest unavailable right now.');
+await Promise.allSettled([figures,digest]);
+}
+byId('refreshOverview').onclick=async()=>{const button=byId('refreshOverview');button.disabled=true;try{await refreshOverview()}finally{button.disabled=false}};
+refreshOverview();
 async function status(){const texts=await Promise.all(['credence','kibble'].map(async room=>{try{const page=await json(`https://technocore.chat/r/${room}?format=json&limit=1`),msgs=page.messages||[];return compactRoomText({room,status:'ok',lastOkAt:Date.now(),roomEmpty:msgs.length===0&&Number(page.last_seq)===0,windowEnd:msgs.at(-1)?.ts},archiveEmptySince(captures,room))}catch{return `${room}: read delayed`}}));byId('roomStatus').textContent=texts.join(' · ')}
-fetch(RAW+'captures.jsonl',{cache:'no-store',signal:AbortSignal.timeout(15000)}).then(r=>r.ok?r.text():'').then(t=>{captures=t.split('\n').filter(Boolean).map(JSON.parse)}).catch(()=>{}).finally(status);setInterval(status,60000);
+status();
+fetchFeed(RAW+'captures.jsonl',{timeoutMs:15000,read:r=>r.text()}).then(t=>{captures=t.split('\n').filter(Boolean).map(JSON.parse)}).catch(()=>{});setInterval(status,60000);
 
 })();

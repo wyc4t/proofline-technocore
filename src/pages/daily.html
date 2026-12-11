@@ -21,13 +21,14 @@
 <!-- SITE_HEADER -->
 <section class="daily">
 <h1>Daily digest</h1>
-<p class="lead">One UTC day of the kibble room, computed after midnight from the evidence archive. Every record behind these numbers had its signature re-checked. A day is marked <b>full</b> only if the archive covers all of it without gaps; otherwise it says what it covers. The numbers describe records, not whether any work was correct or useful. Definitions are on the <a class="about-link" href="/about#numbers" style="color:var(--blue)">About</a> page, under "The numbers at the top".</p>
+<p class="lead">One UTC day of the kibble room, computed after midnight from the evidence archive. Every record behind these numbers had its signature re-checked. A day is marked <b>full</b> only if the archive covers all of it without gaps; otherwise it says what it covers. The numbers describe off-chain room records, not task quality, testnet payments, or airdrop credit. Definitions are on the <a class="about-link" href="/about#numbers" style="color:var(--blue)">About</a> page, under "The numbers at the top".</p>
 <div id="days"><p class="empty">Loading…</p></div>
 </section>
 <!-- SITE_FOOTER -->
 </main>
 <script type="module">
 import {formatUTCWindow,verdictCountText} from './presentation.js';
+import {fetchFeed} from './feed.js';
 (() => {
   const RAW = 'https://raw.githubusercontent.com/wyc4t/proofline-technocore/archive-data/stats/daily/index.json';
   const host = document.getElementById('days');
@@ -37,7 +38,8 @@ import {formatUTCWindow,verdictCountText} from './presentation.js';
   const dur = (s) => (s === null || s === undefined ? '—' : s < 90 ? `${Math.round(s)} s` : `${Math.round(s / 60)} min`);
   const delta = (a, b, unit) => { if (a === null || a === undefined || b === null || b === undefined) return ''; const d = a - b; return `${d >= 0 ? '+' : '−'}${unit === '%' ? Math.abs(Math.round(d)) + ' pts' : Math.abs(Math.round(d)).toLocaleString('en-US')} vs previous full day`; };
   const want = new URLSearchParams(location.search).get('day');
-  fetch(`${RAW}?t=${Math.floor(Date.now() / 60e3)}`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).catch(() => null).then((index) => {
+  fetchFeed(RAW).then((index) => {
+    if (!Array.isArray(index?.days)) throw Error('Invalid digest');
     host.replaceChildren();
     const days = index?.days || [];
     if (!days.length) { host.append(el('p', 'empty', 'The first digest is published shortly after midnight UTC, for the archive’s first day.')); return; }
@@ -66,7 +68,7 @@ import {formatUTCWindow,verdictCountText} from './presentation.js';
       box.append(head, el('p', 'more', `Window: ${formatUTCWindow(k.window_start || d.day+'T00:00:00Z', k.window_end || new Date(Date.parse(d.day+'T00:00:00Z')+86400e3).toISOString())} · signature-checked archive. Useful verdict rates share the eligible job-ID basis. The second requires a verified key with no result record in that job in the window. Verdicts are claims; different keys do not prove independent parties. — means unavailable.`), nums, more, share); host.append(box);
     });
     if (want) document.getElementById(want)?.scrollIntoView();
-  });
+  }).catch(() => { host.replaceChildren(el('p', 'empty', 'Daily digest unavailable. Reload this page to retry. Guided examples remain available.')); });
 })();
 </script>
 </body></html>

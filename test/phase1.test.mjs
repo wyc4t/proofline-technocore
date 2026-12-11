@@ -3,6 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
+import {fetchFeed} from '../src/lib/feed.js';
 import { parseMessage } from '../src/lib/protocol.js';
 import { buildCases } from '../src/lib/cases.js';
 import { reviewCase, evidenceAssessment } from '../src/lib/evidence.js';
@@ -119,9 +120,9 @@ test('actual digest renderer shows both rates and unavailable legacy rate with f
   }
   const host = new Node();
   const html = fs.readFileSync('dist/site-daily.html','utf8');
-  const code = html.match(/<script type="module">([\s\S]*?)<\/script>/)[1].replace(/^import .*;$/m,'');
+  const code = html.match(/<script type="module">([\s\S]*?)<\/script>/)[1].replace(/^import .*;$/gm,'');
   for (const day of [dayData(),dayData(null)]) {
-    vm.runInNewContext(code,{formatUTCWindow,verdictCountText,document:{getElementById:()=>host,createElement:()=>new Node()},location:{search:''},URLSearchParams,fetch:async()=>({ok:true,json:async()=>({days:[day]})}),setTimeout});
+    vm.runInNewContext(code,{fetchFeed:url=>fetchFeed(url,{fetchImpl:async()=>({ok:true,json:async()=>({days:[day]})})}),formatUTCWindow,verdictCountText,document:{getElementById:()=>host,createElement:()=>new Node()},location:{search:''},URLSearchParams,fetch:async()=>({ok:true,json:async()=>({days:[day]})}),setTimeout});
     await new Promise(resolve=>setImmediate(resolve));
     assert.match(host.text(),/USEFUL VERDICT · ANY SENDER 60%/);
     assert.match(host.text(),day.rooms.kibble.with_useful_non_result_key_attestation_pct===null?/— · key with no result here/:/20% · key with no result here/);
