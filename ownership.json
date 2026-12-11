@@ -5,7 +5,7 @@
    "room": "d-proofline-maintainer",
    "expected_owner": "did:key:z6MktqyzYJnWz2zANecvfHHFpBAGJD6JqZySoKb6S39PXPQh",
    "observed_owner": null,
-   "checked_at": "2026-12-11T03:24:48.438Z",
+   "checked_at": "2026-12-11T03:55:14.985Z",
    "status": "missing",
    "read_error": null,
    "last_alert_at": "2026-12-11T01:26:50.748Z"
