@@ -1,0 +1,64 @@
+{
+  "format": "proofline-session-receipt",
+  "version": 1,
+  "channelId": "0x35569542364dd524a715fbe59fd66c4dca58e093c26b82c6a9c0c3ef19bf73a6",
+  "network": {
+    "expectedGenesis": "0x918abd58fb16306b30ef3886514cfaebffecb4de43e82b6f8ec4795c43cfd800",
+    "identity": "capture reports opening Testnet genesis"
+  },
+  "source": {
+    "kind": "retained-rpc-observation",
+    "originalFile": "testnet-multiturn-retry-run-1247053.json",
+    "originalSha256": "ecf74da2549c55de52b5eb9a9911c873db1947275325e77f19802f268204d460",
+    "observedAt": "2026-12-10T21:18:47.681Z",
+    "limitations": [
+      "RPC responses and decoded events were recorded by a local runner. No independent finality verification.",
+      "Decoded events and raw phase bytes are retained; this importer does not re-decode SCALE metadata."
+    ]
+  },
+  "locator": {
+    "txHash": "0xc40a9dd584bb5074c1fec63d464a5d976cf73587827d14d18f5a25476d33ce43",
+    "blockHash": "0xa5a0686ab5502ad2c4d20cd31a3105849b857f5dff277f01ff7e6017453ff83e",
+    "blockNumber": "1247135",
+    "extrinsicIndex": 45
+  },
+  "assurance": "Retained capture consistency checked; chain authenticity and finality not independently verified.",
+  "finality": {
+    "kind": "reported by capture",
+    "head": "0x7d91eaeeb4459c26258b648c26945ef62161ed6301be5bfbde622159e6b2ea05"
+  },
+  "outcome": "settlement observed in capture",
+  "terminalFee": {
+    "payer": "5EhjSzVRxKhhLtp8Txa24DhmPpFajNDsdQVW7LNoKn7iRAM8",
+    "amountRaw": "520601756685000000",
+    "tipRaw": "500000000000000000"
+  },
+  "voucher": {
+    "status": "matching asset issuance in captured extrinsic",
+    "assetId": "0x9eeb574d95c5fec6786b691f65a4b78ca519c5241883113a15418f44f7f076ee",
+    "owner": "5HgqmLjWQsEB8XE4UMFL8KcH9EeUaLkYHEZYSrE9SjBUULU2",
+    "amountRaw": "500000000000000000",
+    "limitation": "Instrument role, decimals, payer binding and campaign eligibility not independently checked. Not an allocation guarantee."
+  },
+  "limitations": [
+    "No inference correctness or task quality assessment.",
+    "Events are treated as belonging to the captured extrinsic; phase binding has not been reverified.",
+    "No airdrop allocation or current voucher conversion rule is inferred."
+  ],
+  "payment": {
+    "minerPaidRaw": "425000000000000000",
+    "cooperative": true
+  },
+  "opening": {
+    "txHash": "0x9003483d43eed964e4ef854aa94e8e7420ae997a02a6b914ed28ddedca3ccf74",
+    "blockHash": "0xa135c64b181a4302c9998278dc518ed5905a23f37d1380973cc3d901a6f5d79e",
+    "blockNumber": "1247053",
+    "feeRaw": "12203421094874632",
+    "escrowRaw": "500000000000000000",
+    "assurance": "Opening fields reported by capture; opening-to-channel event binding not checked."
+  },
+  "captureIntegrity": {
+    "sha256": "cf68f4d4992fa6dce4e4607c40b089665a3cbfb15d4d0cd1f4cdd604e0183ee9",
+    "status": "matches caller-supplied digest; not source authentication"
+  }
+}

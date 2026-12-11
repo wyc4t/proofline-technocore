@@ -1,0 +1,54 @@
+{
+  "format": "proofline-session-receipt",
+  "version": 1,
+  "channelId": "0xc90615286733b4cdf08b43ffd3ffe6b2e5dffa9c6d2d4a2015bfbd76b5eca007",
+  "network": {
+    "expectedGenesis": "0x918abd58fb16306b30ef3886514cfaebffecb4de43e82b6f8ec4795c43cfd800",
+    "identity": "not retained in capture"
+  },
+  "source": {
+    "kind": "retained-rpc-observation",
+    "originalFile": "testnet-timeout-refund-run-1264800.json",
+    "originalSha256": "f2789decb859a5a9b3b04860ef410d200ebaddd81c7fc41950bcf81dfba9035b",
+    "observedAt": null,
+    "limitations": [
+      "RPC responses and decoded events were recorded by a local runner. No independent finality verification.",
+      "Decoded events and raw phase bytes are retained; this importer does not re-decode SCALE metadata."
+    ]
+  },
+  "locator": {
+    "txHash": "0xdbfcc1a8f74aa043a968855b4c8ba3c230ac41040a3edcfa5e2847782e201ffa",
+    "blockHash": "0x8ff51a2f3e7da0ad1d8ebca39907bb61f67cbd7a417183ef5615a39ef9ae6a24",
+    "blockNumber": "1264800",
+    "extrinsicIndex": 89
+  },
+  "assurance": "Retained capture consistency checked; chain authenticity and finality not independently verified.",
+  "finality": {
+    "kind": "reported by capture",
+    "head": "0x7a9a8c4e9b5a3b8a1f526e37494b41be161b27e4a6fe5abb4b23ac7999d9fb03"
+  },
+  "outcome": "timeout refund observed in capture",
+  "terminalFee": {
+    "payer": "5HgqmLjWQsEB8XE4UMFL8KcH9EeUaLkYHEZYSrE9SjBUULU2",
+    "amountRaw": "15600799040882934",
+    "tipRaw": "0"
+  },
+  "voucher": {
+    "status": "not established"
+  },
+  "limitations": [
+    "No inference correctness or task quality assessment.",
+    "Events are treated as belonging to the captured extrinsic; phase binding has not been reverified.",
+    "No airdrop allocation or current voucher conversion rule is inferred."
+  ],
+  "refund": {
+    "grossRaw": "500000000000000000",
+    "feeRaw": "15600799040882934",
+    "netAfterRefundFeeRaw": "484399200959117066",
+    "recipient": "5HgqmLjWQsEB8XE4UMFL8KcH9EeUaLkYHEZYSrE9SjBUULU2"
+  },
+  "captureIntegrity": {
+    "sha256": "ae440c2006b43df144592d5d5000182cc379584bdcaef6bf1e4e9dea802625f9",
+    "status": "matches caller-supplied digest; not source authentication"
+  }
+}

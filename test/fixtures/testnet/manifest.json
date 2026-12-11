@@ -1,0 +1,19 @@
+{
+  "format": "proofline-session-fixtures",
+  "version": 1,
+  "preparedAt": "2026-12-11",
+  "fixtures": [
+    {
+      "file": "settled.json",
+      "sha256": "cf68f4d4992fa6dce4e4607c40b089665a3cbfb15d4d0cd1f4cdd604e0183ee9",
+      "originalFile": "testnet-multiturn-retry-run-1247053.json",
+      "originalSha256": "ecf74da2549c55de52b5eb9a9911c873db1947275325e77f19802f268204d460"
+    },
+    {
+      "file": "refunded.json",
+      "sha256": "ae440c2006b43df144592d5d5000182cc379584bdcaef6bf1e4e9dea802625f9",
+      "originalFile": "testnet-timeout-refund-run-1264800.json",
+      "originalSha256": "f2789decb859a5a9b3b04860ef410d200ebaddd81c7fc41950bcf81dfba9035b"
+    }
+  ]
+}
