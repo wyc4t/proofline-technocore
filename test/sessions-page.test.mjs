@@ -54,10 +54,11 @@ test('session selection supports direct refund links, switching, and unknown-fra
  location.hash='#settled';listeners.hashchange();assert.equal(panels[0].hidden,false);assert.equal(panels[1].hidden,true);assert.ok(!('aria-current' in links[1].attrs));
  location.hash='#unknown';listeners.hashchange();assert.equal(panels[0].hidden,false);
 });
-test('all generated main pages link to Sessions and scripts do not fetch chain state',()=>{
+test('all generated main pages link to Sessions and live reads use only the bounded API',()=>{
  for(const file of ['site-overview','site-cases','site-daily','examples','about','sessions'])assert.match(fs.readFileSync('dist/'+file+'.html','utf8'),/href="\/sessions"/);
  assert.match(fs.readFileSync('dist/sessions.html','utf8'),/href="\/sessions" aria-current="page"/);
- assert.doesNotMatch(fs.readFileSync('dist/sessions.js','utf8'),/fetch\(|innerHTML/);
+ assert.doesNotMatch(fs.readFileSync('dist/sessions.js','utf8'),/innerHTML|submitExtrinsic|privateKey/);
+ assert.match(fs.readFileSync('dist/sessions.js','utf8'),/fetch\('\/api\/session\?/);
  // Both articles are in the HTML without hidden attributes, for no-script access.
  const html=fs.readFileSync('dist/sessions.html','utf8');assert.doesNotMatch(html,/<article[^>]*hidden/);
 });
