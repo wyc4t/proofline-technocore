@@ -144,3 +144,12 @@ adapters. No scheduled chain collector has been enabled.
 Archive feeds have bounded requests and explicit errors. Overview shows statistics
 generation time, labels snapshots over three hours old as stale, and offers manual
 refresh. A failed daily feed is distinct from an empty digest.
+
+## Testnet session examples
+
+The `/sessions` page shows two retained research observations: a cooperative
+settlement and a timeout refund. It provides exact amount breakdowns, block and
+transaction references, and JSON receipt/capture downloads. These are historical
+examples, not live lookup or independent chain verification. The build checks
+fixture integrity against the retained manifest and validates decoded-field
+consistency. See [SESSION-INSPECTOR.md](SESSION-INSPECTOR.md) for scope and limits.

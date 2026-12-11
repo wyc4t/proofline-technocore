@@ -1,0 +1,105 @@
+{
+  "format": "proofline-session-capture",
+  "version": 1,
+  "source": {
+    "kind": "retained-rpc-observation",
+    "originalFile": "testnet-timeout-refund-run-1264800.json",
+    "originalSha256": "f2789decb859a5a9b3b04860ef410d200ebaddd81c7fc41950bcf81dfba9035b",
+    "observedAt": null,
+    "limitations": [
+      "RPC responses and decoded events were recorded by a local runner. No independent finality verification.",
+      "Decoded events and raw phase bytes are retained; this importer does not re-decode SCALE metadata."
+    ]
+  },
+  "observedGenesis": null,
+  "channelId": "0xc90615286733b4cdf08b43ffd3ffe6b2e5dffa9c6d2d4a2015bfbd76b5eca007",
+  "reportedFinalizedHead": "0x7a9a8c4e9b5a3b8a1f526e37494b41be161b27e4a6fe5abb4b23ac7999d9fb03",
+  "terminal": {
+    "txHash": "0xdbfcc1a8f74aa043a968855b4c8ba3c230ac41040a3edcfa5e2847782e201ffa",
+    "blockHash": "0x8ff51a2f3e7da0ad1d8ebca39907bb61f67cbd7a417183ef5615a39ef9ae6a24",
+    "blockNumber": "1264800",
+    "extrinsicIndex": 89,
+    "events": [
+      {
+        "section": "balances",
+        "method": "Withdraw",
+        "data": {
+          "who": "5HgqmLjWQsEB8XE4UMFL8KcH9EeUaLkYHEZYSrE9SjBUULU2",
+          "amount": "0x000000000000000000376cd8150b48f6"
+        }
+      },
+      {
+        "section": "balances",
+        "method": "Transfer",
+        "data": {
+          "from": "5EYCAe5givRj4J2LCBnZV53aisbMcviXBWiWV2kCMrLbGkVw",
+          "to": "5HgqmLjWQsEB8XE4UMFL8KcH9EeUaLkYHEZYSrE9SjBUULU2",
+          "amount": "0x000000000000000006f05b59d3b20000"
+        }
+      },
+      {
+        "section": "computeChannel",
+        "method": "OfferOpenFailed",
+        "data": {
+          "channelId": "0xc90615286733b4cdf08b43ffd3ffe6b2e5dffa9c6d2d4a2015bfbd76b5eca007",
+          "miner": "5Fn3dVUdU3n76nweMH4TPW77gkWBNfNHr6Jq1GPhuf5C5Qyz",
+          "failedOfferOpens": 4
+        }
+      },
+      {
+        "section": "computeChannel",
+        "method": "TimedOutRefunded",
+        "data": {
+          "channelId": "0xc90615286733b4cdf08b43ffd3ffe6b2e5dffa9c6d2d4a2015bfbd76b5eca007",
+          "refunded": "0x000000000000000006f05b59d3b20000"
+        }
+      },
+      {
+        "section": "balances",
+        "method": "Deposit",
+        "data": {
+          "who": "5Gh7LMLE247sWfWx3ZxqrHQo7nDV6CbqJg3Mmkd1h2Br3P89",
+          "amount": "0x000000000000000000376cd8150b48f6"
+        }
+      },
+      {
+        "section": "transactionPayment",
+        "method": "TransactionFeePaid",
+        "data": {
+          "who": "5HgqmLjWQsEB8XE4UMFL8KcH9EeUaLkYHEZYSrE9SjBUULU2",
+          "actualFee": "0x000000000000000000376cd8150b48f6",
+          "tip": 0
+        }
+      },
+      {
+        "section": "system",
+        "method": "ExtrinsicSuccess",
+        "data": {
+          "dispatchInfo": {
+            "weight": {
+              "refTime": 2806581000,
+              "proofSize": 222657
+            },
+            "class": "Normal",
+            "paysFee": "Yes"
+          }
+        }
+      }
+    ],
+    "rawPhaseRecords": [
+      "0x00590000000408f8bc9f7d2ed9e234071b7551e2781c41d53d21a702e867a81e0ac1fe79f17e2cf6480b15d86c3700000000000000000000",
+      "0x005900000004026d6f646c666c6f702f63686e0000000000000000000000000000000000000000f8bc9f7d2ed9e234071b7551e2781c41d53d21a702e867a81e0ac1fe79f17e2c0000b2d3595bf006000000000000000000",
+      "0x00590000006702c90615286733b4cdf08b43ffd3ffe6b2e5dffa9c6d2d4a2015bfbd76b5eca007a43c52ba2519904eebf745e3a3380cb4ab44407f6da598296bf2c247b6c45b7e0400000000",
+      "0x00590000006719c90615286733b4cdf08b43ffd3ffe6b2e5dffa9c6d2d4a2015bfbd76b5eca0070000b2d3595bf006000000000000000000",
+      "0x00590000000407ccb4ccca28782f582e53ab73320b0d7188ebae5c0b0169af2244115f2324bd00f6480b15d86c3700000000000000000000",
+      "0x00590000000500f8bc9f7d2ed9e234071b7551e2781c41d53d21a702e867a81e0ac1fe79f17e2cf6480b15d86c370000000000000000000000000000000000000000000000000000",
+      "0x0059000000000003080749a706970d00000000"
+    ]
+  },
+  "refundSummary": {
+    "payer": "5HgqmLjWQsEB8XE4UMFL8KcH9EeUaLkYHEZYSrE9SjBUULU2",
+    "grossRefundRaw": "500000000000000000",
+    "actualFeeRaw": "15600799040882934",
+    "netRefundRaw": "484399200959117066"
+  }
+}

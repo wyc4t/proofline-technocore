@@ -1,0 +1,176 @@
+{
+  "format": "proofline-session-capture",
+  "version": 1,
+  "source": {
+    "kind": "retained-rpc-observation",
+    "originalFile": "testnet-multiturn-retry-run-1247053.json",
+    "originalSha256": "ecf74da2549c55de52b5eb9a9911c873db1947275325e77f19802f268204d460",
+    "observedAt": "2026-12-10T21:18:47.681Z",
+    "limitations": [
+      "RPC responses and decoded events were recorded by a local runner. No independent finality verification.",
+      "Decoded events and raw phase bytes are retained; this importer does not re-decode SCALE metadata."
+    ]
+  },
+  "observedGenesis": "0x918abd58fb16306b30ef3886514cfaebffecb4de43e82b6f8ec4795c43cfd800",
+  "channelId": "0x35569542364dd524a715fbe59fd66c4dca58e093c26b82c6a9c0c3ef19bf73a6",
+  "reportedFinalizedHead": "0x7d91eaeeb4459c26258b648c26945ef62161ed6301be5bfbde622159e6b2ea05",
+  "terminal": {
+    "txHash": "0xc40a9dd584bb5074c1fec63d464a5d976cf73587827d14d18f5a25476d33ce43",
+    "blockHash": "0xa5a0686ab5502ad2c4d20cd31a3105849b857f5dff277f01ff7e6017453ff83e",
+    "blockNumber": "1247135",
+    "extrinsicIndex": 45,
+    "events": [
+      {
+        "section": "balances",
+        "method": "Withdraw",
+        "data": {
+          "who": "5EhjSzVRxKhhLtp8Txa24DhmPpFajNDsdQVW7LNoKn7iRAM8",
+          "amount": "0x000000000000000007398c8a18a75d40"
+        }
+      },
+      {
+        "section": "balances",
+        "method": "Transfer",
+        "data": {
+          "from": "5EYCAe5givRj4J2LCBnZV53aisbMcviXBWiWV2kCMrLbGkVw",
+          "to": "5EYCAe5giumXmKtUnwoAVToPXqSpB1CvoaUw9iXSQb4bbeR3",
+          "amount": "0x000000000000000000f8b0a10e470000"
+        }
+      },
+      {
+        "section": "computeChannel",
+        "method": "ValidatorFeeAccrued",
+        "data": {
+          "channelId": "0x35569542364dd524a715fbe59fd66c4dca58e093c26b82c6a9c0c3ef19bf73a6",
+          "source": "5EYCAe5givRj4J2LCBnZV53aisbMcviXBWiWV2kCMrLbGkVw",
+          "feeAccount": "5EYCAe5giumXmKtUnwoAVToPXqSpB1CvoaUw9iXSQb4bbeR3",
+          "amount": "0x000000000000000000f8b0a10e470000"
+        }
+      },
+      {
+        "section": "balances",
+        "method": "Transfer",
+        "data": {
+          "from": "5EYCAe5givRj4J2LCBnZV53aisbMcviXBWiWV2kCMrLbGkVw",
+          "to": "5EhjSzVRxKhhLtp8Txa24DhmPpFajNDsdQVW7LNoKn7iRAM8",
+          "amount": "0x000000000000000005e5e73f8d8a8000"
+        }
+      },
+      {
+        "section": "computeChannel",
+        "method": "AuditFeeEarmarked",
+        "data": {
+          "channelId": "0x35569542364dd524a715fbe59fd66c4dca58e093c26b82c6a9c0c3ef19bf73a6",
+          "amount": "0x00000000000000000011c37937e08000"
+        }
+      },
+      {
+        "section": "assets",
+        "method": "Issued",
+        "data": {
+          "assetId": "0x9eeb574d95c5fec6786b691f65a4b78ca519c5241883113a15418f44f7f076ee",
+          "owner": "5HgqmLjWQsEB8XE4UMFL8KcH9EeUaLkYHEZYSrE9SjBUULU2",
+          "amount": "0x000000000000000006f05b59d3b20000"
+        }
+      },
+      {
+        "section": "ledger",
+        "method": "Issued",
+        "data": {
+          "instrument": "0x9eeb574d95c5fec6786b691f65a4b78ca519c5241883113a15418f44f7f076ee",
+          "beneficiary": "5HgqmLjWQsEB8XE4UMFL8KcH9EeUaLkYHEZYSrE9SjBUULU2",
+          "units": "0x000000000000000006f05b59d3b20000"
+        }
+      },
+      {
+        "section": "assets",
+        "method": "Issued",
+        "data": {
+          "assetId": "0xc0c7530b3840cb2e29ac8714fda06d6c1f353bcc20e2dbb156693c772bb4ad14",
+          "owner": "5EhjSzVRxKhhLtp8Txa24DhmPpFajNDsdQVW7LNoKn7iRAM8",
+          "amount": "0x000000000000000005e5e73f8d8a8000"
+        }
+      },
+      {
+        "section": "ledger",
+        "method": "Issued",
+        "data": {
+          "instrument": "0xc0c7530b3840cb2e29ac8714fda06d6c1f353bcc20e2dbb156693c772bb4ad14",
+          "beneficiary": "5EhjSzVRxKhhLtp8Txa24DhmPpFajNDsdQVW7LNoKn7iRAM8",
+          "units": "0x000000000000000005e5e73f8d8a8000"
+        }
+      },
+      {
+        "section": "computeChannel",
+        "method": "Settled",
+        "data": {
+          "channelId": "0x35569542364dd524a715fbe59fd66c4dca58e093c26b82c6a9c0c3ef19bf73a6",
+          "minerPaid": "0x000000000000000005e5e73f8d8a8000",
+          "burned": 0,
+          "aggregateGn": 42694,
+          "cooperative": true
+        }
+      },
+      {
+        "section": "balances",
+        "method": "Deposit",
+        "data": {
+          "who": "5EtEjt8HCbr3fgfdDJ5Gcd1v1fb2DRqheQqKAu6KFRbn9kkY",
+          "amount": "0x000000000000000007398c8a18a75d40"
+        }
+      },
+      {
+        "section": "transactionPayment",
+        "method": "TransactionFeePaid",
+        "data": {
+          "who": "5EhjSzVRxKhhLtp8Txa24DhmPpFajNDsdQVW7LNoKn7iRAM8",
+          "actualFee": "0x000000000000000007398c8a18a75d40",
+          "tip": "0x000000000000000006f05b59d3b20000"
+        }
+      },
+      {
+        "section": "system",
+        "method": "ExtrinsicSuccess",
+        "data": {
+          "dispatchInfo": {
+            "weight": {
+              "refTime": 4120350000,
+              "proofSize": 359509
+            },
+            "class": "Normal",
+            "paysFee": "Yes"
+          }
+        }
+      }
+    ],
+    "rawPhaseRecords": [
+      "0x002d000000040874b5e7c054f6ac4e0408c063fde520eb9d1bad6ecc65388bb5f6542fb1d2e564405da7188a8c3907000000000000000000",
+      "0x002d00000004026d6f646c666c6f702f63686e00000000000000000000000000000000000000006d6f646c666c2f696665657300000000000000000000000000000000000000000000470ea1b0f800000000000000000000",
+      "0x002d000000673f35569542364dd524a715fbe59fd66c4dca58e093c26b82c6a9c0c3ef19bf73a66d6f646c666c6f702f63686e00000000000000000000000000000000000000006d6f646c666c2f696665657300000000000000000000000000000000000000000000470ea1b0f800000000000000000000",
+      "0x002d00000004026d6f646c666c6f702f63686e000000000000000000000000000000000000000074b5e7c054f6ac4e0408c063fde520eb9d1bad6ecc65388bb5f6542fb1d2e56400808a8d3fe7e505000000000000000000",
+      "0x002d000000673035569542364dd524a715fbe59fd66c4dca58e093c26b82c6a9c0c3ef19bf73a60080e03779c31100000000000000000000",
+      "0x002d00000096019eeb574d95c5fec6786b691f65a4b78ca519c5241883113a15418f44f7f076eef8bc9f7d2ed9e234071b7551e2781c41d53d21a702e867a81e0ac1fe79f17e2c0000b2d3595bf006000000000000000000",
+      "0x002d00000098069eeb574d95c5fec6786b691f65a4b78ca519c5241883113a15418f44f7f076eef8bc9f7d2ed9e234071b7551e2781c41d53d21a702e867a81e0ac1fe79f17e2c0000b2d3595bf006000000000000000000",
+      "0x002d0000009601c0c7530b3840cb2e29ac8714fda06d6c1f353bcc20e2dbb156693c772bb4ad1474b5e7c054f6ac4e0408c063fde520eb9d1bad6ecc65388bb5f6542fb1d2e56400808a8d3fe7e505000000000000000000",
+      "0x002d0000009806c0c7530b3840cb2e29ac8714fda06d6c1f353bcc20e2dbb156693c772bb4ad1474b5e7c054f6ac4e0408c063fde520eb9d1bad6ecc65388bb5f6542fb1d2e56400808a8d3fe7e505000000000000000000",
+      "0x002d000000671735569542364dd524a715fbe59fd66c4dca58e093c26b82c6a9c0c3ef19bf73a600808a8d3fe7e505000000000000000000000000000000000000000000000000c6a600000000000000000000000000000100",
+      "0x002d00000004077cb8f65b38d310d54f918bc46bd0b041f5a009c70b05b533444f7c10d746d573405da7188a8c3907000000000000000000",
+      "0x002d000000050074b5e7c054f6ac4e0408c063fde520eb9d1bad6ecc65388bb5f6542fb1d2e564405da7188a8c390700000000000000000000b2d3595bf006000000000000000000",
+      "0x002d000000000003308d97f556f11500000000"
+    ]
+  },
+  "opening": {
+    "txHash": "0x9003483d43eed964e4ef854aa94e8e7420ae997a02a6b914ed28ddedca3ccf74",
+    "block": 1247053,
+    "blockHash": "0xa135c64b181a4302c9998278dc518ed5905a23f37d1380973cc3d901a6f5d79e",
+    "feeRaw": "12203421094874632",
+    "escrowRaw": "500000000000000000"
+  },
+  "voucherCandidate": {
+    "assetId": "0x9eeb574d95c5fec6786b691f65a4b78ca519c5241883113a15418f44f7f076ee",
+    "owner": "5HgqmLjWQsEB8XE4UMFL8KcH9EeUaLkYHEZYSrE9SjBUULU2",
+    "amount": "500000000000000000",
+    "txHash": "0xc40a9dd584bb5074c1fec63d464a5d976cf73587827d14d18f5a25476d33ce43",
+    "blockHash": "0xa5a0686ab5502ad2c4d20cd31a3105849b857f5dff277f01ff7e6017453ff83e"
+  }
+}
