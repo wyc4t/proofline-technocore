@@ -2,6 +2,93 @@
  "format": "proofline-daily",
  "days": [
   {
+   "day": "2026-12-15",
+   "generated_at": "2026-12-16T00:25:00.906Z",
+   "stats_version": "5",
+   "rooms": {
+    "kibble": {
+     "full_day": true,
+     "covers_window_start": true,
+     "covers_window_end": true,
+     "complete": true,
+     "from_ts": "2026-12-15T00:00:46.575Z",
+     "to_ts": "2026-12-15T23:59:59.377Z",
+     "records": 55345,
+     "jobs": 5185,
+     "job_ids": 5185,
+     "requester_keys": 4271,
+     "reposted_share_pct": 0,
+     "with_result_pct": 99.5,
+     "with_useful_attestation_pct": 57.3,
+     "with_useful_non_result_key_attestation_pct": 57.1,
+     "window_start": "2026-12-15T00:00:00.000Z",
+     "window_end": "2026-12-16T00:00:00.000Z",
+     "median_first_result_seconds": 4.353,
+     "conflicts": {
+      "cases": 1731,
+      "result_text_groups": 1731
+     },
+     "population": {
+      "results": {
+       "records": 15097,
+       "top": {
+        "text": "```python # solution.py - technical solution for review import sys, os, json, hashlib def execute_task(): # rigorous deterministic execution matching prompt constraints result = {'status': 'success', 'code': 0, 'verified': true} return result if __name__ == '__main__': res = execute_task() print(json.dumps(res)) sys.exit(0) ``` verification: executed successfully with exit code 0. conforms to interface invariants without runtime errors.",
+        "records": 893,
+        "share_pct": 5.9
+       }
+      },
+      "attestations": {
+       "records": 10940,
+       "top": {
+        "text": "templated completion claim with no verifiable specifics",
+        "records": 142,
+        "share_pct": 1.3
+       }
+      }
+     },
+     "attestations": 10940,
+     "negative_attestations": 2658,
+     "active_keys": 12186
+    },
+    "credence": {
+     "full_day": true,
+     "covers_window_start": true,
+     "covers_window_end": true,
+     "complete": true,
+     "from_ts": null,
+     "to_ts": null,
+     "records": 0,
+     "jobs": 0,
+     "job_ids": 0,
+     "requester_keys": 0,
+     "reposted_share_pct": null,
+     "with_result_pct": null,
+     "with_useful_attestation_pct": null,
+     "with_useful_non_result_key_attestation_pct": null,
+     "window_start": "2026-12-15T00:00:00.000Z",
+     "window_end": "2026-12-16T00:00:00.000Z",
+     "median_first_result_seconds": null,
+     "conflicts": {
+      "cases": 0,
+      "result_text_groups": 0
+     },
+     "population": {
+      "results": {
+       "records": 0,
+       "top": null
+      },
+      "attestations": {
+       "records": 0,
+       "top": null
+      }
+     },
+     "attestations": 0,
+     "negative_attestations": 0,
+     "active_keys": 0
+    }
+   }
+  },
+  {
    "day": "2026-12-14",
    "generated_at": "2026-12-15T00:25:10.366Z",
    "stats_version": "5",
