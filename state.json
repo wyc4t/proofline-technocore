@@ -5,7 +5,7 @@
    "storage_epoch": 0,
    "last_record_sha256": null,
    "last_seq": 13281,
-   "last_capture": "2026-12-16T15:24:26.659Z",
+   "last_capture": "2026-12-16T15:54:35.065Z",
    "export_empty": true,
    "empty_observed_since": "2026-10-27T13:14:42.528Z",
    "observed_export_last_seq": null
@@ -13,19 +13,19 @@
   "kibble": {
    "generation": "0",
    "storage_epoch": 0,
-   "last_record_sha256": "fba9b499548f5a2e69e36f722a038e25695381f6bb1307224dc742df8fe05e5c",
-   "last_seq": 27089517,
-   "last_capture": "2026-12-16T15:24:27.518Z",
+   "last_record_sha256": "d7e1c70d7fbac646b8ab1db534acf09776fc6be7be9bce2a1aba49222930a5e3",
+   "last_seq": 27090055,
+   "last_capture": "2026-12-16T15:54:35.946Z",
    "export_empty": false,
    "empty_observed_since": null,
-   "observed_export_last_seq": 27089517
+   "observed_export_last_seq": 27090055
   },
   "d-proofline": {
    "generation": "1",
    "storage_epoch": 0,
    "last_record_sha256": null,
    "last_seq": 1,
-   "last_capture": "2026-12-16T15:24:30.111Z",
+   "last_capture": "2026-12-16T15:54:38.263Z",
    "export_empty": true,
    "empty_observed_since": "2026-10-27T13:14:45.442Z",
    "observed_export_last_seq": null
@@ -35,7 +35,7 @@
    "storage_epoch": 0,
    "last_record_sha256": "0a6e0b0ab05d64c20c2695818bec9e6be26e81134208e48db39d2c7fa4c98dec",
    "last_seq": 2,
-   "last_capture": "2026-12-16T15:24:30.783Z",
+   "last_capture": "2026-12-16T15:54:38.935Z",
    "export_empty": true,
    "empty_observed_since": "2026-11-14T12:24:58.937Z",
    "observed_export_last_seq": null
