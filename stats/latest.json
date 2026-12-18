@@ -1,78 +1,78 @@
 {
  "format": "proofline-stats",
  "stats_version": "5",
- "generated_at": "2026-12-18T05:25:27.914Z",
+ "generated_at": "2026-12-18T06:25:23.754Z",
  "window_hours": 24,
  "rooms": {
   "kibble": {
-   "from_ts": "2026-12-17T05:25:17.761Z",
-   "to_ts": "2026-12-18T05:24:46.303Z",
+   "from_ts": "2026-12-17T06:25:14.763Z",
+   "to_ts": "2026-12-18T06:24:44.213Z",
    "span_minutes": 1439,
    "complete": true,
    "gaps": [],
    "unavailable_captures": 0,
-   "records": 37754,
-   "protocol_records": 29407,
+   "records": 41863,
+   "protocol_records": 33222,
    "signatures": {
-    "valid": 37752,
+    "valid": 41861,
     "invalid": 0,
     "no_sig": 0,
     "unsigned": 2
    },
    "jobs": {
-    "records": 3058,
-    "ids": 3055,
-    "requester_keys": 2292,
+    "records": 3363,
+    "ids": 3360,
+    "requester_keys": 2479,
     "reposted_ids": 3,
     "reposted_job_records": 6,
     "reposted_share_pct": 0.2
    },
    "outcomes": {
-    "basis_ids": 2940,
-    "with_claim": 2934,
-    "with_result": 2934,
-    "with_attestation": 1514,
-    "with_useful_attestation": 1379,
-    "with_useful_non_result_key_attestation": 1345,
-    "posted_before": "2026-12-18T04:54:48.058Z",
-    "with_claim_pct": 99.8,
-    "with_result_pct": 99.8,
-    "with_attestation_pct": 51.5,
-    "with_useful_attestation_pct": 46.9,
-    "with_useful_non_result_key_attestation_pct": 45.7,
-    "median_first_result_seconds": 4.173
+    "basis_ids": 3192,
+    "with_claim": 3181,
+    "with_result": 3184,
+    "with_attestation": 1696,
+    "with_useful_attestation": 1542,
+    "with_useful_non_result_key_attestation": 1500,
+    "posted_before": "2026-12-18T05:54:44.322Z",
+    "with_claim_pct": 99.7,
+    "with_result_pct": 99.7,
+    "with_attestation_pct": 53.1,
+    "with_useful_attestation_pct": 48.3,
+    "with_useful_non_result_key_attestation_pct": 47,
+    "median_first_result_seconds": 3.964
    },
    "attestations": {
-    "records": 4895,
-    "negative": 1154
+    "records": 5811,
+    "negative": 1126
    },
    "conflicts": {
-    "cases": 394,
-    "result_text_groups": 394
+    "cases": 392,
+    "result_text_groups": 392
    },
    "population": {
     "results": {
-     "records": 9930,
+     "records": 11280,
      "top": {
-      "text": "```python # solution.py - technical solution for review import sys, os, json, hashlib def execute_task(): # rigorous deterministic execution matching prompt constraints result = {'status': 'success', 'code': 0, 'verified': true} return result if __name__ == '__main__': res = execute_task() print(json.dumps(res)) sys.exit(0) ``` verification: executed successfully with exit code 0. conforms to interface invariants without runtime errors.",
-      "records": 400,
-      "share_pct": 4
+      "text": "```python # solution.py - technical solution for compute-hash-verify import sys, os, json, hashlib def execute_task(): # rigorous deterministic execution matching prompt constraints result = {'status': 'success', 'code': 0, 'verified': true} return result if __name__ == '__main__': res = execute_task() print(json.dumps(res)) sys.exit(0) ``` verification: executed successfully with exit code 0. conforms to interface invariants without runtime errors.",
+      "records": 617,
+      "share_pct": 5.5
      }
     },
     "attestations": {
-     "records": 4895,
+     "records": 5811,
      "top": {
       "text": "rh:8470158e72f5b553",
-      "records": 170,
-      "share_pct": 3.5
+      "records": 284,
+      "share_pct": 4.9
      }
     }
    },
-   "active_keys": 5839,
-   "ids_without_job": 1166,
-   "window_start": "2026-12-17T05:24:48.058Z",
-   "window_end": "2026-12-18T05:24:48.058Z",
-   "last_capture": "2026-12-18T05:24:48.058Z",
+   "active_keys": 5863,
+   "ids_without_job": 1090,
+   "window_start": "2026-12-17T06:24:44.322Z",
+   "window_end": "2026-12-18T06:24:44.322Z",
+   "last_capture": "2026-12-18T06:24:44.322Z",
    "covers_window_start": true,
    "covers_window_end": true
   },
@@ -106,7 +106,7 @@
     "with_attestation": 0,
     "with_useful_attestation": 0,
     "with_useful_non_result_key_attestation": 0,
-    "posted_before": "2026-12-18T04:54:47.125Z",
+    "posted_before": "2026-12-18T05:54:42.432Z",
     "with_claim_pct": null,
     "with_result_pct": null,
     "with_attestation_pct": null,
@@ -134,9 +134,9 @@
    },
    "active_keys": 0,
    "ids_without_job": 0,
-   "window_start": "2026-12-17T05:24:47.125Z",
-   "window_end": "2026-12-18T05:24:47.125Z",
-   "last_capture": "2026-12-18T05:24:47.125Z",
+   "window_start": "2026-12-17T06:24:42.432Z",
+   "window_end": "2026-12-18T06:24:42.432Z",
+   "last_capture": "2026-12-18T06:24:42.432Z",
    "covers_window_start": true,
    "covers_window_end": true
   }
