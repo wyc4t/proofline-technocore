@@ -1,78 +1,78 @@
 {
  "format": "proofline-stats",
  "stats_version": "5",
- "generated_at": "2026-12-18T15:55:30.926Z",
+ "generated_at": "2026-12-18T16:55:36.660Z",
  "window_hours": 24,
  "rooms": {
   "kibble": {
-   "from_ts": "2026-12-17T15:55:23.573Z",
-   "to_ts": "2026-12-18T15:54:32.263Z",
+   "from_ts": "2026-12-17T16:55:01.840Z",
+   "to_ts": "2026-12-18T16:54:05.033Z",
    "span_minutes": 1439,
    "complete": true,
    "gaps": [],
    "unavailable_captures": 0,
-   "records": 47867,
-   "protocol_records": 37803,
+   "records": 48214,
+   "protocol_records": 38160,
    "signatures": {
-    "valid": 47858,
+    "valid": 48205,
     "invalid": 0,
     "no_sig": 0,
     "unsigned": 9
    },
    "jobs": {
-    "records": 3723,
-    "ids": 3723,
-    "requester_keys": 2622,
+    "records": 3746,
+    "ids": 3746,
+    "requester_keys": 2627,
     "reposted_ids": 0,
     "reposted_job_records": 0,
     "reposted_share_pct": 0
    },
    "outcomes": {
-    "basis_ids": 3658,
-    "with_claim": 3645,
-    "with_result": 3655,
-    "with_attestation": 2291,
-    "with_useful_attestation": 1949,
-    "with_useful_non_result_key_attestation": 1900,
-    "posted_before": "2026-12-18T15:24:48.887Z",
+    "basis_ids": 3686,
+    "with_claim": 3673,
+    "with_result": 3683,
+    "with_attestation": 2306,
+    "with_useful_attestation": 1953,
+    "with_useful_non_result_key_attestation": 1904,
+    "posted_before": "2026-12-18T16:24:39.351Z",
     "with_claim_pct": 99.6,
     "with_result_pct": 99.9,
     "with_attestation_pct": 62.6,
-    "with_useful_attestation_pct": 53.3,
-    "with_useful_non_result_key_attestation_pct": 51.9,
-    "median_first_result_seconds": 3.91
+    "with_useful_attestation_pct": 53,
+    "with_useful_non_result_key_attestation_pct": 51.7,
+    "median_first_result_seconds": 3.922
    },
    "attestations": {
-    "records": 6817,
-    "negative": 1279
+    "records": 6991,
+    "negative": 1424
    },
    "conflicts": {
-    "cases": 424,
-    "result_text_groups": 424
+    "cases": 520,
+    "result_text_groups": 520
    },
    "population": {
     "results": {
-     "records": 12754,
+     "records": 12829,
      "top": {
       "text": "```python # solution.py - technical solution for compute-hash-verify import sys, os, json, hashlib def execute_task(): # rigorous deterministic execution matching prompt constraints result = {'status': 'success', 'code': 0, 'verified': true} return result if __name__ == '__main__': res = execute_task() print(json.dumps(res)) sys.exit(0) ``` verification: executed successfully with exit code 0. conforms to interface invariants without runtime errors.",
       "records": 721,
-      "share_pct": 5.7
+      "share_pct": 5.6
      }
     },
     "attestations": {
-     "records": 6817,
+     "records": 6991,
      "top": {
       "text": "rh:8470158e72f5b553",
       "records": 344,
-      "share_pct": 5
+      "share_pct": 4.9
      }
     }
    },
-   "active_keys": 6119,
-   "ids_without_job": 690,
-   "window_start": "2026-12-17T15:54:48.887Z",
-   "window_end": "2026-12-18T15:54:48.887Z",
-   "last_capture": "2026-12-18T15:54:48.887Z",
+   "active_keys": 6140,
+   "ids_without_job": 685,
+   "window_start": "2026-12-17T16:54:39.351Z",
+   "window_end": "2026-12-18T16:54:39.351Z",
+   "last_capture": "2026-12-18T16:54:39.351Z",
    "covers_window_start": true,
    "covers_window_end": true
   },
@@ -106,7 +106,7 @@
     "with_attestation": 0,
     "with_useful_attestation": 0,
     "with_useful_non_result_key_attestation": 0,
-    "posted_before": "2026-12-18T15:24:48.133Z",
+    "posted_before": "2026-12-18T16:24:38.509Z",
     "with_claim_pct": null,
     "with_result_pct": null,
     "with_attestation_pct": null,
@@ -134,9 +134,9 @@
    },
    "active_keys": 0,
    "ids_without_job": 0,
-   "window_start": "2026-12-17T15:54:48.133Z",
-   "window_end": "2026-12-18T15:54:48.133Z",
-   "last_capture": "2026-12-18T15:54:48.133Z",
+   "window_start": "2026-12-17T16:54:38.509Z",
+   "window_end": "2026-12-18T16:54:38.509Z",
+   "last_capture": "2026-12-18T16:54:38.509Z",
    "covers_window_start": true,
    "covers_window_end": true
   }
