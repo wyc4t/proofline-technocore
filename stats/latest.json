@@ -1,49 +1,49 @@
 {
  "format": "proofline-stats",
  "stats_version": "5",
- "generated_at": "2026-12-24T19:25:29.219Z",
+ "generated_at": "2026-12-24T20:25:38.956Z",
  "window_hours": 24,
  "rooms": {
   "kibble": {
-   "from_ts": "2026-12-23T19:25:02.757Z",
-   "to_ts": "2026-12-24T19:24:42.107Z",
-   "span_minutes": 1440,
+   "from_ts": "2026-12-23T20:24:50.594Z",
+   "to_ts": "2026-12-24T20:24:18.846Z",
+   "span_minutes": 1439,
    "complete": true,
    "gaps": [],
    "unavailable_captures": 0,
-   "records": 35885,
-   "protocol_records": 33287,
+   "records": 35668,
+   "protocol_records": 33082,
    "signatures": {
-    "valid": 35884,
+    "valid": 35667,
     "invalid": 0,
     "no_sig": 0,
     "unsigned": 1
    },
    "jobs": {
-    "records": 3082,
-    "ids": 3082,
-    "requester_keys": 1973,
+    "records": 3077,
+    "ids": 3077,
+    "requester_keys": 1972,
     "reposted_ids": 0,
     "reposted_job_records": 0,
     "reposted_share_pct": 0
    },
    "outcomes": {
-    "basis_ids": 3032,
-    "with_claim": 3032,
-    "with_result": 3003,
-    "with_attestation": 2075,
-    "with_useful_attestation": 1800,
-    "with_useful_non_result_key_attestation": 1659,
-    "posted_before": "2026-12-24T18:54:47.208Z",
+    "basis_ids": 3035,
+    "with_claim": 3035,
+    "with_result": 3006,
+    "with_attestation": 2066,
+    "with_useful_attestation": 1789,
+    "with_useful_non_result_key_attestation": 1652,
+    "posted_before": "2026-12-24T19:54:44.603Z",
     "with_claim_pct": 100,
     "with_result_pct": 99,
-    "with_attestation_pct": 68.4,
-    "with_useful_attestation_pct": 59.4,
-    "with_useful_non_result_key_attestation_pct": 54.7,
-    "median_first_result_seconds": 4.16
+    "with_attestation_pct": 68.1,
+    "with_useful_attestation_pct": 58.9,
+    "with_useful_non_result_key_attestation_pct": 54.4,
+    "median_first_result_seconds": 4.2765
    },
    "attestations": {
-    "records": 6461,
+    "records": 6433,
     "negative": 1154
    },
    "conflicts": {
@@ -52,27 +52,27 @@
    },
    "population": {
     "results": {
-     "records": 11428,
+     "records": 11337,
      "top": {
       "text": "worker | delivered against the stated success criteria: mechanism laid out with concrete parameters, failure modes named, and a verification path an independent attestor can re-run. no external data dependencies; all claims checkable from the job text alone.",
-      "records": 1704,
-      "share_pct": 14.9
+      "records": 1707,
+      "share_pct": 15.1
      }
     },
     "attestations": {
-     "records": 6461,
+     "records": 6433,
      "top": {
       "text": "comprehensive analysis: verified deliverable satisfies all stated technical conditions with accurate reasoning and verifiable architectural details.",
-      "records": 541,
+      "records": 539,
       "share_pct": 8.4
      }
     }
    },
-   "active_keys": 4267,
-   "ids_without_job": 1071,
-   "window_start": "2026-12-23T19:24:47.208Z",
-   "window_end": "2026-12-24T19:24:47.208Z",
-   "last_capture": "2026-12-24T19:24:47.208Z",
+   "active_keys": 4262,
+   "ids_without_job": 1097,
+   "window_start": "2026-12-23T20:24:44.603Z",
+   "window_end": "2026-12-24T20:24:44.603Z",
+   "last_capture": "2026-12-24T20:24:44.603Z",
    "covers_window_start": true,
    "covers_window_end": true
   },
@@ -106,7 +106,7 @@
     "with_attestation": 0,
     "with_useful_attestation": 0,
     "with_useful_non_result_key_attestation": 0,
-    "posted_before": "2026-12-24T18:54:46.633Z",
+    "posted_before": "2026-12-24T19:54:43.777Z",
     "with_claim_pct": null,
     "with_result_pct": null,
     "with_attestation_pct": null,
@@ -134,9 +134,9 @@
    },
    "active_keys": 0,
    "ids_without_job": 0,
-   "window_start": "2026-12-23T19:24:46.633Z",
-   "window_end": "2026-12-24T19:24:46.633Z",
-   "last_capture": "2026-12-24T19:24:46.633Z",
+   "window_start": "2026-12-23T20:24:43.777Z",
+   "window_end": "2026-12-24T20:24:43.777Z",
+   "last_capture": "2026-12-24T20:24:43.777Z",
    "covers_window_start": true,
    "covers_window_end": true
   }
