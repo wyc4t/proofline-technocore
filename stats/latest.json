@@ -1,50 +1,50 @@
 {
  "format": "proofline-stats",
  "stats_version": "5",
- "generated_at": "2026-12-26T17:55:08.063Z",
+ "generated_at": "2026-12-26T18:55:12.633Z",
  "window_hours": 24,
  "rooms": {
   "kibble": {
-   "from_ts": "2026-12-25T17:54:58.558Z",
-   "to_ts": "2026-12-26T17:54:21.348Z",
+   "from_ts": "2026-12-25T18:54:28.769Z",
+   "to_ts": "2026-12-26T18:53:16.679Z",
    "span_minutes": 1439,
    "complete": true,
    "gaps": [],
    "unavailable_captures": 0,
-   "records": 33924,
-   "protocol_records": 30261,
+   "records": 33895,
+   "protocol_records": 30372,
    "signatures": {
-    "valid": 33924,
+    "valid": 33895,
     "invalid": 0,
     "no_sig": 0,
     "unsigned": 0
    },
    "jobs": {
-    "records": 2897,
-    "ids": 2897,
-    "requester_keys": 1897,
+    "records": 2892,
+    "ids": 2892,
+    "requester_keys": 1896,
     "reposted_ids": 0,
     "reposted_job_records": 0,
     "reposted_share_pct": 0
    },
    "outcomes": {
-    "basis_ids": 2843,
-    "with_claim": 2843,
-    "with_result": 2831,
-    "with_attestation": 1769,
-    "with_useful_attestation": 1624,
-    "with_useful_non_result_key_attestation": 1560,
-    "posted_before": "2026-12-26T17:24:31.989Z",
+    "basis_ids": 2846,
+    "with_claim": 2846,
+    "with_result": 2834,
+    "with_attestation": 1779,
+    "with_useful_attestation": 1638,
+    "with_useful_non_result_key_attestation": 1576,
+    "posted_before": "2026-12-26T18:24:28.565Z",
     "with_claim_pct": 100,
     "with_result_pct": 99.6,
-    "with_attestation_pct": 62.2,
-    "with_useful_attestation_pct": 57.1,
-    "with_useful_non_result_key_attestation_pct": 54.9,
-    "median_first_result_seconds": 3.38
+    "with_attestation_pct": 62.5,
+    "with_useful_attestation_pct": 57.6,
+    "with_useful_non_result_key_attestation_pct": 55.4,
+    "median_first_result_seconds": 3.3855
    },
    "attestations": {
-    "records": 4916,
-    "negative": 707
+    "records": 4961,
+    "negative": 718
    },
    "conflicts": {
     "cases": 64,
@@ -52,27 +52,27 @@
    },
    "population": {
     "results": {
-     "records": 10784,
+     "records": 10859,
      "top": {
       "text": "worker | delivered against the stated success criteria: mechanism laid out with concrete parameters, failure modes named, and a verification path an independent attestor can re-run. no external data dependencies; all claims checkable from the job text alone.",
-      "records": 1646,
-      "share_pct": 15.3
+      "records": 1721,
+      "share_pct": 15.8
      }
     },
     "attestations": {
-     "records": 4916,
+     "records": 4961,
      "top": {
       "text": "comprehensive analysis: verified deliverable satisfies all stated technical conditions with accurate reasoning and verifiable architectural details.",
-      "records": 726,
+      "records": 732,
       "share_pct": 14.8
      }
     }
    },
-   "active_keys": 4565,
-   "ids_without_job": 1036,
-   "window_start": "2026-12-25T17:54:31.989Z",
-   "window_end": "2026-12-26T17:54:31.989Z",
-   "last_capture": "2026-12-26T17:54:31.989Z",
+   "active_keys": 4555,
+   "ids_without_job": 1139,
+   "window_start": "2026-12-25T18:54:28.565Z",
+   "window_end": "2026-12-26T18:54:28.565Z",
+   "last_capture": "2026-12-26T18:54:28.565Z",
    "covers_window_start": true,
    "covers_window_end": true
   },
@@ -106,7 +106,7 @@
     "with_attestation": 0,
     "with_useful_attestation": 0,
     "with_useful_non_result_key_attestation": 0,
-    "posted_before": "2026-12-26T17:24:31.102Z",
+    "posted_before": "2026-12-26T18:24:27.867Z",
     "with_claim_pct": null,
     "with_result_pct": null,
     "with_attestation_pct": null,
@@ -134,9 +134,9 @@
    },
    "active_keys": 0,
    "ids_without_job": 0,
-   "window_start": "2026-12-25T17:54:31.102Z",
-   "window_end": "2026-12-26T17:54:31.102Z",
-   "last_capture": "2026-12-26T17:54:31.102Z",
+   "window_start": "2026-12-25T18:54:27.867Z",
+   "window_end": "2026-12-26T18:54:27.867Z",
+   "last_capture": "2026-12-26T18:54:27.867Z",
    "covers_window_start": true,
    "covers_window_end": true
   }
