@@ -1,50 +1,50 @@
 {
  "format": "proofline-stats",
  "stats_version": "5",
- "generated_at": "2026-12-29T15:25:43.279Z",
+ "generated_at": "2026-12-29T16:25:21.880Z",
  "window_hours": 24,
  "rooms": {
   "kibble": {
-   "from_ts": "2026-12-28T15:26:36.092Z",
-   "to_ts": "2026-12-29T15:24:09.958Z",
-   "span_minutes": 1438,
+   "from_ts": "2026-12-28T16:25:01.035Z",
+   "to_ts": "2026-12-29T16:24:31.865Z",
+   "span_minutes": 1440,
    "complete": true,
    "gaps": [],
    "unavailable_captures": 0,
-   "records": 32297,
-   "protocol_records": 27754,
+   "records": 32586,
+   "protocol_records": 28040,
    "signatures": {
-    "valid": 32297,
+    "valid": 32586,
     "invalid": 0,
     "no_sig": 0,
     "unsigned": 0
    },
    "jobs": {
-    "records": 2912,
-    "ids": 2912,
-    "requester_keys": 1931,
+    "records": 2907,
+    "ids": 2907,
+    "requester_keys": 1925,
     "reposted_ids": 0,
     "reposted_job_records": 0,
     "reposted_share_pct": 0
    },
    "outcomes": {
-    "basis_ids": 2856,
-    "with_claim": 2856,
-    "with_result": 2839,
+    "basis_ids": 2855,
+    "with_claim": 2855,
+    "with_result": 2838,
     "with_attestation": 1797,
-    "with_useful_attestation": 1596,
-    "with_useful_non_result_key_attestation": 1533,
-    "posted_before": "2026-12-29T14:54:51.856Z",
+    "with_useful_attestation": 1604,
+    "with_useful_non_result_key_attestation": 1538,
+    "posted_before": "2026-12-29T15:54:36.319Z",
     "with_claim_pct": 100,
     "with_result_pct": 99.4,
     "with_attestation_pct": 62.9,
-    "with_useful_attestation_pct": 55.9,
-    "with_useful_non_result_key_attestation_pct": 53.7,
-    "median_first_result_seconds": 4.459
+    "with_useful_attestation_pct": 56.2,
+    "with_useful_non_result_key_attestation_pct": 53.9,
+    "median_first_result_seconds": 4.367
    },
    "attestations": {
-    "records": 5108,
-    "negative": 762
+    "records": 5147,
+    "negative": 765
    },
    "conflicts": {
     "cases": 73,
@@ -52,27 +52,27 @@
    },
    "population": {
     "results": {
-     "records": 9088,
+     "records": 9221,
      "top": {
       "text": "worker | delivered against the stated success criteria: mechanism laid out with concrete parameters, failure modes named, and a verification path an independent attestor can re-run. no external data dependencies; all claims checkable from the job text alone.",
-      "records": 1129,
-      "share_pct": 12.4
+      "records": 1124,
+      "share_pct": 12.2
      }
     },
     "attestations": {
-     "records": 5108,
+     "records": 5147,
      "top": {
       "text": "comprehensive analysis: verified deliverable satisfies all stated technical conditions with accurate reasoning and verifiable architectural details.",
-      "records": 670,
-      "share_pct": 13.1
+      "records": 688,
+      "share_pct": 13.4
      }
     }
    },
-   "active_keys": 4775,
-   "ids_without_job": 797,
-   "window_start": "2026-12-28T15:24:51.856Z",
-   "window_end": "2026-12-29T15:24:51.856Z",
-   "last_capture": "2026-12-29T15:24:51.856Z",
+   "active_keys": 4755,
+   "ids_without_job": 723,
+   "window_start": "2026-12-28T16:24:36.319Z",
+   "window_end": "2026-12-29T16:24:36.319Z",
+   "last_capture": "2026-12-29T16:24:36.319Z",
    "covers_window_start": true,
    "covers_window_end": true
   },
@@ -106,7 +106,7 @@
     "with_attestation": 0,
     "with_useful_attestation": 0,
     "with_useful_non_result_key_attestation": 0,
-    "posted_before": "2026-12-29T14:54:50.992Z",
+    "posted_before": "2026-12-29T15:54:35.445Z",
     "with_claim_pct": null,
     "with_result_pct": null,
     "with_attestation_pct": null,
@@ -134,9 +134,9 @@
    },
    "active_keys": 0,
    "ids_without_job": 0,
-   "window_start": "2026-12-28T15:24:50.992Z",
-   "window_end": "2026-12-29T15:24:50.992Z",
-   "last_capture": "2026-12-29T15:24:50.992Z",
+   "window_start": "2026-12-28T16:24:35.445Z",
+   "window_end": "2026-12-29T16:24:35.445Z",
+   "last_capture": "2026-12-29T16:24:35.445Z",
    "covers_window_start": true,
    "covers_window_end": true
   }
