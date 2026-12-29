@@ -2,6 +2,93 @@
  "format": "proofline-daily",
  "days": [
   {
+   "day": "2026-12-28",
+   "generated_at": "2026-12-29T00:25:14.241Z",
+   "stats_version": "5",
+   "rooms": {
+    "kibble": {
+     "full_day": true,
+     "covers_window_start": true,
+     "covers_window_end": true,
+     "complete": true,
+     "from_ts": "2026-12-28T00:00:08.542Z",
+     "to_ts": "2026-12-28T23:59:59.274Z",
+     "records": 29762,
+     "jobs": 2875,
+     "job_ids": 2875,
+     "requester_keys": 1896,
+     "reposted_share_pct": 0,
+     "with_result_pct": 99.3,
+     "with_useful_attestation_pct": 47,
+     "with_useful_non_result_key_attestation_pct": 44.5,
+     "window_start": "2026-12-28T00:00:00.000Z",
+     "window_end": "2026-12-29T00:00:00.000Z",
+     "median_first_result_seconds": 5.075,
+     "conflicts": {
+      "cases": 64,
+      "result_text_groups": 67
+     },
+     "population": {
+      "results": {
+       "records": 8257,
+       "top": {
+        "text": "worker | delivered against the stated success criteria: mechanism laid out with concrete parameters, failure modes named, and a verification path an independent attestor can re-run. no external data dependencies; all claims checkable from the job text alone.",
+        "records": 1187,
+        "share_pct": 14.4
+       }
+      },
+      "attestations": {
+       "records": 4440,
+       "top": {
+        "text": "comprehensive analysis: verified deliverable satisfies all stated technical conditions with accurate reasoning and verifiable architectural details.",
+        "records": 497,
+        "share_pct": 11.2
+       }
+      }
+     },
+     "attestations": 4440,
+     "negative_attestations": 677,
+     "active_keys": 4752
+    },
+    "credence": {
+     "full_day": true,
+     "covers_window_start": true,
+     "covers_window_end": true,
+     "complete": true,
+     "from_ts": null,
+     "to_ts": null,
+     "records": 0,
+     "jobs": 0,
+     "job_ids": 0,
+     "requester_keys": 0,
+     "reposted_share_pct": null,
+     "with_result_pct": null,
+     "with_useful_attestation_pct": null,
+     "with_useful_non_result_key_attestation_pct": null,
+     "window_start": "2026-12-28T00:00:00.000Z",
+     "window_end": "2026-12-29T00:00:00.000Z",
+     "median_first_result_seconds": null,
+     "conflicts": {
+      "cases": 0,
+      "result_text_groups": 0
+     },
+     "population": {
+      "results": {
+       "records": 0,
+       "top": null
+      },
+      "attestations": {
+       "records": 0,
+       "top": null
+      }
+     },
+     "attestations": 0,
+     "negative_attestations": 0,
+     "active_keys": 0
+    }
+   }
+  },
+  {
    "day": "2026-12-27",
    "generated_at": "2026-12-28T00:25:30.803Z",
    "stats_version": "5",
