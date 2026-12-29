@@ -1,78 +1,78 @@
 {
  "format": "proofline-stats",
  "stats_version": "5",
- "generated_at": "2026-12-29T10:55:18.470Z",
+ "generated_at": "2026-12-29T12:25:30.206Z",
  "window_hours": 24,
  "rooms": {
   "kibble": {
-   "from_ts": "2026-12-28T10:54:46.287Z",
-   "to_ts": "2026-12-29T10:53:51.256Z",
+   "from_ts": "2026-12-28T12:25:09.187Z",
+   "to_ts": "2026-12-29T12:23:56.851Z",
    "span_minutes": 1439,
    "complete": true,
    "gaps": [],
    "unavailable_captures": 0,
-   "records": 31173,
-   "protocol_records": 26604,
+   "records": 31652,
+   "protocol_records": 27078,
    "signatures": {
-    "valid": 31173,
+    "valid": 31652,
     "invalid": 0,
     "no_sig": 0,
     "unsigned": 0
    },
    "jobs": {
-    "records": 2916,
-    "ids": 2916,
-    "requester_keys": 1941,
+    "records": 2917,
+    "ids": 2917,
+    "requester_keys": 1935,
     "reposted_ids": 0,
     "reposted_job_records": 0,
     "reposted_share_pct": 0
    },
    "outcomes": {
-    "basis_ids": 2856,
-    "with_claim": 2856,
-    "with_result": 2834,
-    "with_attestation": 1658,
-    "with_useful_attestation": 1477,
-    "with_useful_non_result_key_attestation": 1405,
-    "posted_before": "2026-12-29T10:24:37.031Z",
+    "basis_ids": 2860,
+    "with_claim": 2860,
+    "with_result": 2838,
+    "with_attestation": 1771,
+    "with_useful_attestation": 1571,
+    "with_useful_non_result_key_attestation": 1504,
+    "posted_before": "2026-12-29T11:54:44.169Z",
     "with_claim_pct": 100,
     "with_result_pct": 99.2,
-    "with_attestation_pct": 58.1,
-    "with_useful_attestation_pct": 51.7,
-    "with_useful_non_result_key_attestation_pct": 49.2,
-    "median_first_result_seconds": 6.088
+    "with_attestation_pct": 61.9,
+    "with_useful_attestation_pct": 54.9,
+    "with_useful_non_result_key_attestation_pct": 52.6,
+    "median_first_result_seconds": 4.962999999999999
    },
    "attestations": {
-    "records": 4804,
-    "negative": 697
+    "records": 5003,
+    "negative": 737
    },
    "conflicts": {
-    "cases": 67,
-    "result_text_groups": 68
+    "cases": 70,
+    "result_text_groups": 71
    },
    "population": {
     "results": {
-     "records": 8673,
+     "records": 8796,
      "top": {
       "text": "worker | delivered against the stated success criteria: mechanism laid out with concrete parameters, failure modes named, and a verification path an independent attestor can re-run. no external data dependencies; all claims checkable from the job text alone.",
-      "records": 1175,
-      "share_pct": 13.5
+      "records": 1140,
+      "share_pct": 13
      }
     },
     "attestations": {
-     "records": 4804,
+     "records": 5003,
      "top": {
       "text": "comprehensive analysis: verified deliverable satisfies all stated technical conditions with accurate reasoning and verifiable architectural details.",
-      "records": 619,
-      "share_pct": 12.9
+      "records": 635,
+      "share_pct": 12.7
      }
     }
    },
-   "active_keys": 4859,
-   "ids_without_job": 868,
-   "window_start": "2026-12-28T10:54:37.031Z",
-   "window_end": "2026-12-29T10:54:37.031Z",
-   "last_capture": "2026-12-29T10:54:37.031Z",
+   "active_keys": 4827,
+   "ids_without_job": 907,
+   "window_start": "2026-12-28T12:24:44.169Z",
+   "window_end": "2026-12-29T12:24:44.169Z",
+   "last_capture": "2026-12-29T12:24:44.169Z",
    "covers_window_start": true,
    "covers_window_end": true
   },
@@ -106,7 +106,7 @@
     "with_attestation": 0,
     "with_useful_attestation": 0,
     "with_useful_non_result_key_attestation": 0,
-    "posted_before": "2026-12-29T10:24:36.324Z",
+    "posted_before": "2026-12-29T11:54:43.257Z",
     "with_claim_pct": null,
     "with_result_pct": null,
     "with_attestation_pct": null,
@@ -134,9 +134,9 @@
    },
    "active_keys": 0,
    "ids_without_job": 0,
-   "window_start": "2026-12-28T10:54:36.324Z",
-   "window_end": "2026-12-29T10:54:36.324Z",
-   "last_capture": "2026-12-29T10:54:36.324Z",
+   "window_start": "2026-12-28T12:24:43.257Z",
+   "window_end": "2026-12-29T12:24:43.257Z",
+   "last_capture": "2026-12-29T12:24:43.257Z",
    "covers_window_start": true,
    "covers_window_end": true
   }
