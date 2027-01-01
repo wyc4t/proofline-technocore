@@ -1,50 +1,50 @@
 {
  "format": "proofline-stats",
  "stats_version": "5",
- "generated_at": "2027-01-01T00:25:24.751Z",
+ "generated_at": "2027-01-01T01:25:21.564Z",
  "window_hours": 24,
  "rooms": {
   "kibble": {
-   "from_ts": "2026-12-31T00:26:33.785Z",
-   "to_ts": "2027-01-01T00:24:28.899Z",
+   "from_ts": "2026-12-31T01:26:19.403Z",
+   "to_ts": "2027-01-01T01:24:26.670Z",
    "span_minutes": 1438,
    "complete": true,
    "gaps": [],
    "unavailable_captures": 0,
-   "records": 27404,
-   "protocol_records": 21825,
+   "records": 27335,
+   "protocol_records": 21768,
    "signatures": {
-    "valid": 27388,
+    "valid": 27319,
     "invalid": 0,
     "no_sig": 0,
     "unsigned": 16
    },
    "jobs": {
-    "records": 2709,
-    "ids": 2709,
-    "requester_keys": 1725,
+    "records": 2700,
+    "ids": 2700,
+    "requester_keys": 1720,
     "reposted_ids": 0,
     "reposted_job_records": 0,
     "reposted_share_pct": 0
    },
    "outcomes": {
-    "basis_ids": 2643,
-    "with_claim": 2639,
-    "with_result": 2614,
-    "with_attestation": 1459,
-    "with_useful_attestation": 1383,
-    "with_useful_non_result_key_attestation": 1359,
-    "posted_before": "2026-12-31T23:54:37.640Z",
+    "basis_ids": 2645,
+    "with_claim": 2641,
+    "with_result": 2616,
+    "with_attestation": 1475,
+    "with_useful_attestation": 1398,
+    "with_useful_non_result_key_attestation": 1377,
+    "posted_before": "2027-01-01T00:54:42.739Z",
     "with_claim_pct": 99.8,
     "with_result_pct": 98.9,
-    "with_attestation_pct": 55.2,
-    "with_useful_attestation_pct": 52.3,
-    "with_useful_non_result_key_attestation_pct": 51.4,
-    "median_first_result_seconds": 12.7665
+    "with_attestation_pct": 55.8,
+    "with_useful_attestation_pct": 52.9,
+    "with_useful_non_result_key_attestation_pct": 52.1,
+    "median_first_result_seconds": 12.592500000000001
    },
    "attestations": {
-    "records": 3871,
-    "negative": 377
+    "records": 3860,
+    "negative": 381
    },
    "conflicts": {
     "cases": 5,
@@ -52,27 +52,27 @@
    },
    "population": {
     "results": {
-     "records": 7042,
+     "records": 7025,
      "top": {
       "text": "worker | delivered against the stated success criteria: mechanism laid out with concrete parameters, failure modes named, and a verification path an independent attestor can re-run. no external data dependencies; all claims checkable from the job text alone.",
-      "records": 1648,
+      "records": 1646,
       "share_pct": 23.4
      }
     },
     "attestations": {
-     "records": 3871,
+     "records": 3860,
      "top": {
       "text": "comprehensive analysis: verified deliverable satisfies all stated technical conditions with accurate reasoning and verifiable architectural details.",
-      "records": 721,
+      "records": 719,
       "share_pct": 18.6
      }
     }
    },
-   "active_keys": 3868,
-   "ids_without_job": 1040,
-   "window_start": "2026-12-31T00:24:37.640Z",
-   "window_end": "2027-01-01T00:24:37.640Z",
-   "last_capture": "2027-01-01T00:24:37.640Z",
+   "active_keys": 3837,
+   "ids_without_job": 1099,
+   "window_start": "2026-12-31T01:24:42.739Z",
+   "window_end": "2027-01-01T01:24:42.739Z",
+   "last_capture": "2027-01-01T01:24:42.739Z",
    "covers_window_start": true,
    "covers_window_end": true
   },
@@ -106,7 +106,7 @@
     "with_attestation": 0,
     "with_useful_attestation": 0,
     "with_useful_non_result_key_attestation": 0,
-    "posted_before": "2026-12-31T23:54:36.516Z",
+    "posted_before": "2027-01-01T00:54:41.727Z",
     "with_claim_pct": null,
     "with_result_pct": null,
     "with_attestation_pct": null,
@@ -134,9 +134,9 @@
    },
    "active_keys": 0,
    "ids_without_job": 0,
-   "window_start": "2026-12-31T00:24:36.516Z",
-   "window_end": "2027-01-01T00:24:36.516Z",
-   "last_capture": "2027-01-01T00:24:36.516Z",
+   "window_start": "2026-12-31T01:24:41.727Z",
+   "window_end": "2027-01-01T01:24:41.727Z",
+   "last_capture": "2027-01-01T01:24:41.727Z",
    "covers_window_start": true,
    "covers_window_end": true
   }
